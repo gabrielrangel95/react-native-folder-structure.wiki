@@ -9,3 +9,8 @@ import { MyComponent, MySecondComponent, MyThirdComponent } from '../../componen
 ```
 import { MyScreen, MySecondScreen, MyThirdScreen } from '../../screens'
 ```
+
+<strong>Styles:</strong> 
+```
+import styles from './MyComponentStyle'
+```
