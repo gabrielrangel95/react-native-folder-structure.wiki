@@ -24,6 +24,9 @@ MyProject
 │   │    └── fonts
 │   │    └── colors
 │   ├── screens
+│   │      └── MyScreen
+│   │      │     └── MyScreen.js
+│   │      │     └── MyScreenStyle.js
 │   │      └── index.js
 │   ├── RootNavigator.js
 │   └── App.js
