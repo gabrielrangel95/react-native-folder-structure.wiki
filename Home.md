@@ -20,6 +20,9 @@ MyProject
 │   │    └── store
 │   │           └── index.js
 │   ├── resources
+│   │    └── img
+│   │    └── fonts
+│   │    └── colors
 │   ├── screens
 │   │      └── index.js
 │   ├── RootNavigator.js
