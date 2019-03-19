@@ -1,3 +1,11 @@
+## Main Techs
+
+- React Native (with or without Expo)
+- Styled Components
+- Redux
+- Redux Saga
+- React Navigation
+
 ## General Structure of the project
 ```
 MyProject
