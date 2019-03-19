@@ -33,3 +33,6 @@ export { MyStatelessFunctionalComponent}
 
 import styled from 'styled-components-native'
 export const MyView = styled.View``;
+
+
+⚠️ If a component has a subcomponent, it should be inside of the own component folder
