@@ -1,3 +1,5 @@
+
+```
 import { createStackNavigator, createBottomTabNavigator, SwitchNavigator } from 'react-navigation';
 import {
   Login,
@@ -57,3 +59,4 @@ const Router = SwitchNavigator(
 );
 
 export { AppRouter };
+```
