@@ -1,6 +1,7 @@
 ## Main Techs
 
 - React Native (with or without Expo)
+- TypeScript
 - Styled Components
 - Redux
 - Redux Saga
