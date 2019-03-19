@@ -1,6 +1,7 @@
 The interfaces folder contains all interfaces that will be used on the app. Mainly, it is used for redux actions and reducers. In that way, if we import it in a component connected to redux, we will have the props for this component
 
-Ex:** <user.ts>**
+**Ex: <user.ts>**
+
 ```
 import { IGenericErrorAction } from '@interfaces/action';
 import { Action } from 'redux';
